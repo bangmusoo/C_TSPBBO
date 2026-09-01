@@ -46,14 +46,14 @@ If you'd like to contribute to the project, please follow these steps:
 
 ## Issues
 
-If you encounter any issues or have suggestions, please open an issue on the [Issues](https://github.com/ExploAi/C_TSPBBO/issues) page.
+If you encounter any issues or have suggestions, please open an issue on the [Issues](https://github.com/METEResearch/C_TSPBBO/issues) page.
 
 Thank you for exploring the C_TSPBBO project! 🚀
 
 <div align="center">
   
 ----------------------
-> >  <br/> &copy; *by Explo* <br/>  
+> >  <br/> &copy; *by METE Research* <br/>  
 ----------------------
 
 <details>
@@ -65,7 +65,7 @@ Thank you for exploring the C_TSPBBO project! 🚀
 
 <div align="center">
 
-[![Stargazers repo roster for @ExploAi/C_TSPBBO](http://reporoster.com/stars/dark/ExploAi/C_TSPBBO)](https://github.com/ExploAi/C_TSPBBO/stargazers)
+[![Stargazers repo roster for @METE Research/C_TSPBBO](http://reporoster.com/stars/dark/METEResearch/C_TSPBBO)](https://github.com/METEResearch/C_TSPBBO/stargazers)
 
 
 
@@ -75,14 +75,14 @@ Thank you for exploring the C_TSPBBO project! 🚀
 
 <div align="center" >
 
-[![Forkers repo roster for @ExploAi/C_TSPBBO](http://reporoster.com/forks/dark/ExploAi/C_TSPBBO)](https://github.com/ExploAi/C_TSPBBO/network/members)
+[![Forkers repo roster for @METE Research/C_TSPBBO](http://reporoster.com/forks/dark/METEResearch/C_TSPBBO)](https://github.com/METEResearch/C_TSPBBO/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://contrib.rocks/image?repo=ExploAi/C_TSPBBO"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://contrib.rocks/image?repo=METEResearch/C_TSPBBO"/>
 </a>
 
 
@@ -91,30 +91,30 @@ Thank you for exploring the C_TSPBBO project! 🚀
 <div align="center">
 
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/ExploAi/C_TSPBBO?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/METEResearch/C_TSPBBO?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/ExploAi/C_TSPBBO?style=social)
+![GitHub License](https://img.shields.io/github/license/METEResearch/C_TSPBBO?style=social)
 
  <p align="center">
-<a href="https://www.buymeacoffee.com/ExploAi"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=ExploAi&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=ffffff&coffee_colour=FFDF00" title="☕ This will motivate me to continue on creating more open source codes "/></a>
+<a href="https://www.buymeacoffee.com/METE Research"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=METE Research&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=ffffff&coffee_colour=FFDF00" title="☕ This will motivate me to continue on creating more open source codes "/></a>
 </p>
 
 
 </div>
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://github.com/METEResearch/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://github.com/METEResearch/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://github.com/METEResearch/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
 
